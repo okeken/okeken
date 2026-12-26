@@ -22,23 +22,5 @@ No activity tracked
 <!--END_SECTION:waka-->
 
 
-# My Latest Blog posts
-
-<!-- blog-post-list:start -->
-## DEV Community\: okeken
-
-The latest articles on DEV Community by okeken \(@okeken\).
-
-[Read more](https://dev.to/okeken)
-> Last updated: Saturday, December 26, 2026 at 12:37:16 PM
-
-> Showing 5 of 6 posts.
-
-[![How to Download a Folder from GitHub](https://raw.githubusercontent.com/okeken/okeken/main/blog-post-list-output/DEV_Community__okeken/How_to_Download_a_Folder_from_GitHub.svg)](https://dev.to/okeken/how-to-download-a-folder-from-github-523h)
-[![Regex for Developers: From Zero to Confident with a Real-Time Tester](https://raw.githubusercontent.com/okeken/okeken/main/blog-post-list-output/DEV_Community__okeken/Regex_for_Developers__From_Zero_to_Confident_with_a_Real-Time_Tester.svg)](https://dev.to/okeken/regex-for-developers-from-zero-to-confident-with-a-real-time-tester-2j6h)
-[![Javascript to know for Reactjs](https://raw.githubusercontent.com/okeken/okeken/main/blog-post-list-output/DEV_Community__okeken/Javascript_to_know_for_Reactjs.svg)](https://dev.to/okeken/javascript-to-know-for-reactjs-5e34)
-[![How to create an admin panel in React JS - Part 2](https://raw.githubusercontent.com/okeken/okeken/main/blog-post-list-output/DEV_Community__okeken/How_to_create_an_admin_panel_in_React_JS_-_Part_2.svg)](https://dev.to/okeken/how-to-create-an-admin-panel-in-react-js-part-2-3j9)
-[![How to create an admin panel in React JS- Part 1](https://raw.githubusercontent.com/okeken/okeken/main/blog-post-list-output/DEV_Community__okeken/How_to_create_an_admin_panel_in_React_JS-_Part_1.svg)](https://dev.to/okeken/how-to-create-an-admin-panel-in-react-js-26d6)
-
 
 <!-- blog-post-list:end -->
